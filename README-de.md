@@ -1,6 +1,6 @@
 # AI Agent Guardrails & Ruleset
 
-[🇬🇧 English](README.md) · [🇹🇷 Türkçe](README-tr.md) · **🇩🇪 Deutsch**
+[🇬🇧 English](README.md) · [🇹🇷 Türkçe](README-tr.md) · **🇩🇪 Deutsch** · [🇷🇺 Русский](README-ru.md)
 
 > Ein portables, sprach- und werkzeugunabhängiges Regelwerk, das KI-Coding-Agenten (Claude Code, Cursor, Roo Code, Cline, Windsurf, GitHub Copilot und Co.) dazu bringt, in jedem Projekt **sicher, ordentlich und nicht-destruktiv** zu arbeiten.
 
@@ -44,13 +44,15 @@ agent-ruleset/
 ├── README.md       # Schaufenster / Integrationsleitfaden (English)
 ├── README-tr.md    # Schaufenster / Integrationsleitfaden (Türkçe)
 ├── README-de.md    # Schaufenster / Integrationsleitfaden (Deutsch)
+├── README-ru.md    # Schaufenster / Integrationsleitfaden (Русский)
 ├── LICENSE         # MIT-Lizenz
 ├── rules-en.md     # Kanonisches Regelwerk — English
 ├── rules-tr.md     # Kanonisches Regelwerk — Türkçe
-└── rules-de.md     # Kanonisches Regelwerk — Deutsch
+├── rules-de.md     # Kanonisches Regelwerk — Deutsch
+└── rules-ru.md     # Kanonisches Regelwerk — Русский
 ```
 
-**`rules-tr.md` (Türkisch), `rules-en.md` (Englisch) und `rules-de.md` (Deutsch) sind kanonische, gleichwertige Regelwerke.** Sie sind inhaltlich identisch – jede Übersetzung gibt die anderen sinngemäß wieder. **Wähle die Version, die zur Sprache deines Teams passt,** und ignoriere die übrigen; du bindest immer nur eine in dein Projekt ein.
+**Jede `rules-*.md` ist ein kanonisches, gleichwertiges Regelwerk** – `rules-en.md` (Englisch), `rules-tr.md` (Türkisch), `rules-de.md` (Deutsch) und `rules-ru.md` (Russisch) sind inhaltlich identisch. **Wähle die Version, die zur Sprache deines Teams passt,** und ignoriere die übrigen; du bindest immer nur eine in dein Projekt ein.
 
 ---
 
@@ -129,7 +131,7 @@ ln -s "$PWD/rules-en.md" ../my-project/CLAUDE.md
 
 ## Schnellstart
 
-1. **Wähle deine Sprache** – `rules-en.md` (Englisch), `rules-tr.md` (Türkisch) oder `rules-de.md` (Deutsch).
+1. **Wähle deine Sprache** – `rules-en.md` (Englisch), `rules-tr.md` (Türkisch), `rules-de.md` (Deutsch) oder `rules-ru.md` (Russisch).
 2. **Lege sie in dein Projekt** – über eine der obigen Methoden (Submodule, Kopieren oder Symlink).
 3. **Benenne sie nach der Konvention deines Werkzeugs um** – z. B. `CLAUDE.md`, `.cursorrules`, `.windsurfrules`, `.github/copilot-instructions.md`.
 4. **Committe sie**, damit die Agenten des gesamten Teams dieselben Schutzplanken teilen (ersetze `<your-rules-file>` durch den in Schritt 3 gewählten Namen):

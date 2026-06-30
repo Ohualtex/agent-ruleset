@@ -1,6 +1,6 @@
 # AI Agent Guardrails & Ruleset
 
-**🇬🇧 English** · [🇹🇷 Türkçe](README-tr.md) · [🇩🇪 Deutsch](README-de.md)
+**🇬🇧 English** · [🇹🇷 Türkçe](README-tr.md) · [🇩🇪 Deutsch](README-de.md) · [🇷🇺 Русский](README-ru.md)
 
 > A portable, language- and tool-agnostic ruleset that makes AI coding agents (Claude Code, Cursor, Roo Code, Cline, Windsurf, GitHub Copilot, and friends) operate **safely, tidily, and non-destructively** inside any project.
 
@@ -44,13 +44,15 @@ agent-ruleset/
 ├── README.md      # This showcase / integration guide (English)
 ├── README-tr.md   # Showcase / integration guide (Türkçe)
 ├── README-de.md   # Showcase / integration guide (Deutsch)
+├── README-ru.md   # Showcase / integration guide (Русский)
 ├── LICENSE        # MIT license
 ├── rules-en.md    # Canonical ruleset — English
 ├── rules-tr.md    # Canonical ruleset — Türkçe
-└── rules-de.md    # Canonical ruleset — Deutsch
+├── rules-de.md    # Canonical ruleset — Deutsch
+└── rules-ru.md    # Canonical ruleset — Русский
 ```
 
-**`rules-tr.md` (Türkçe) and `rules-en.md` (English) are the two canonical, equivalent rulesets.** They are identical in meaning — `rules-en.md` is a complete English translation of the Turkish source. **Pick the one that matches your team's language** and ignore the other; you only ever wire one into your project.
+**Every `rules-*.md` is a canonical, equivalent ruleset** — `rules-en.md` (English), `rules-tr.md` (Türkçe), `rules-de.md` (Deutsch), and `rules-ru.md` (Русский) are identical in meaning. **Pick the one that matches your team's language** and ignore the rest; you only ever wire one into your project.
 
 ---
 
@@ -129,7 +131,7 @@ ln -s "$PWD/rules-en.md" ../my-project/CLAUDE.md
 
 ## Quick start
 
-1. **Choose your language** — `rules-en.md` (English) or `rules-tr.md` (Türkçe).
+1. **Choose your language** — `rules-en.md` (English), `rules-tr.md` (Türkçe), `rules-de.md` (Deutsch), or `rules-ru.md` (Русский).
 2. **Drop it into your project** via one of the methods above (submodule, copy, or symlink).
 3. **Rename to your tool's convention** — e.g. `CLAUDE.md`, `.cursorrules`, `.windsurfrules`, `.github/copilot-instructions.md`.
 4. **Commit it** so the whole team's agents share the same guardrails (replace `<your-rules-file>` with the name you chose in step 3):

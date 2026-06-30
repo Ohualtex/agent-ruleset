@@ -1,6 +1,6 @@
 # AI Agent Guardrails & Ruleset
 
-[🇬🇧 English](README.md) · **🇹🇷 Türkçe** · [🇩🇪 Deutsch](README-de.md)
+[🇬🇧 English](README.md) · **🇹🇷 Türkçe** · [🇩🇪 Deutsch](README-de.md) · [🇷🇺 Русский](README-ru.md)
 
 > Yapay zekâ kodlama ajanlarının (Claude Code, Cursor, Roo Code, Cline, Windsurf, GitHub Copilot ve benzerleri) herhangi bir projede **güvenli, düzenli ve yıkıcı olmayan** şekilde çalışmasını sağlayan; taşınabilir, dilden ve araçtan bağımsız bir kural seti.
 
@@ -44,13 +44,15 @@ agent-ruleset/
 ├── README.md       # İngilizce vitrin / entegrasyon rehberi
 ├── README-tr.md    # Türkçe vitrin / entegrasyon rehberi (bu dosya)
 ├── README-de.md    # Almanca vitrin / entegrasyon rehberi
+├── README-ru.md    # Rusça vitrin / entegrasyon rehberi
 ├── LICENSE         # MIT lisansı
 ├── rules-en.md     # Kanonik kural seti — İngilizce
 ├── rules-tr.md     # Kanonik kural seti — Türkçe
-└── rules-de.md     # Kanonik kural seti — Almanca
+├── rules-de.md     # Kanonik kural seti — Almanca
+└── rules-ru.md     # Kanonik kural seti — Rusça
 ```
 
-**`rules-tr.md` (Türkçe) ve `rules-en.md` (İngilizce), iki kanonik ve eşdeğer kural setidir.** Anlam olarak birbirinin aynısıdır — `rules-en.md`, Türkçe kaynağın eksiksiz İngilizce çevirisidir. **Ekibinin diline uyanı seç** ve diğerini görmezden gel; projene yalnızca birini bağlarsın.
+**Her `rules-*.md` kanonik ve eşdeğer bir kural setidir** — `rules-en.md` (İngilizce), `rules-tr.md` (Türkçe), `rules-de.md` (Almanca) ve `rules-ru.md` (Rusça) anlamca birbirinin aynısıdır. **Ekibinin diline uyanı seç** ve diğerlerini görmezden gel; projene yalnızca birini bağlarsın.
 
 ---
 
@@ -129,7 +131,7 @@ ln -s "$PWD/rules-en.md" ../my-project/CLAUDE.md
 
 ## Hızlı başlangıç
 
-1. **Dilini seç** — `rules-en.md` (İngilizce) veya `rules-tr.md` (Türkçe).
+1. **Dilini seç** — `rules-en.md` (İngilizce), `rules-tr.md` (Türkçe), `rules-de.md` (Almanca) veya `rules-ru.md` (Rusça).
 2. **Projene bırak** — yukarıdaki yöntemlerden biriyle (submodule, kopyalama veya symlink).
 3. **Aracının konvansiyonuna göre yeniden adlandır** — ör. `CLAUDE.md`, `.cursorrules`, `.windsurfrules`, `.github/copilot-instructions.md`.
 4. **Commit'le** — böylece tüm ekibin ajanları aynı koruma frenlerini paylaşır (`<your-rules-file>` yerine 3. adımda seçtiğin adı yaz):
