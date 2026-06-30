@@ -1,6 +1,6 @@
 # AI Agent Guardrails & Ruleset
 
-**🇬🇧 English** · [🇹🇷 Türkçe](README-tr.md)
+**🇬🇧 English** · [🇹🇷 Türkçe](README-tr.md) · [🇩🇪 Deutsch](README-de.md)
 
 > A portable, language- and tool-agnostic ruleset that makes AI coding agents (Claude Code, Cursor, Roo Code, Cline, Windsurf, GitHub Copilot, and friends) operate **safely, tidily, and non-destructively** inside any project.
 
@@ -43,9 +43,11 @@ A handful of principles drive every rule:
 agent-ruleset/
 ├── README.md      # This showcase / integration guide (English)
 ├── README-tr.md   # Showcase / integration guide (Türkçe)
+├── README-de.md   # Showcase / integration guide (Deutsch)
 ├── LICENSE        # MIT license
+├── rules-en.md    # Canonical ruleset — English
 ├── rules-tr.md    # Canonical ruleset — Türkçe
-└── rules-en.md    # Canonical ruleset — English
+└── rules-de.md    # Canonical ruleset — Deutsch
 ```
 
 **`rules-tr.md` (Türkçe) and `rules-en.md` (English) are the two canonical, equivalent rulesets.** They are identical in meaning — `rules-en.md` is a complete English translation of the Turkish source. **Pick the one that matches your team's language** and ignore the other; you only ever wire one into your project.
@@ -140,7 +142,7 @@ git add <your-rules-file> && git commit -m "Add AI agent guardrails"
 
 ## Contributing
 
-PRs that refine, clarify, or extend the rules are welcome. **One requirement:** `rules-tr.md` and `rules-en.md` must be kept in sync — any change to one needs the equivalent change in the other so both canonical versions stay identical in meaning. The same applies to `README.md` and `README-tr.md`.
+PRs that refine, clarify, or extend the rules are welcome. **One requirement:** keep all language versions in sync — every `rules-*.md` must match the others in meaning, and likewise every `README*.md`. A change to one needs the equivalent change in all the others.
 
 ## License
 

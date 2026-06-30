@@ -1,6 +1,6 @@
 # AI Agent Guardrails & Ruleset
 
-**🇹🇷 Türkçe** · [🇬🇧 English](README.md)
+[🇬🇧 English](README.md) · **🇹🇷 Türkçe** · [🇩🇪 Deutsch](README-de.md)
 
 > Yapay zekâ kodlama ajanlarının (Claude Code, Cursor, Roo Code, Cline, Windsurf, GitHub Copilot ve benzerleri) herhangi bir projede **güvenli, düzenli ve yıkıcı olmayan** şekilde çalışmasını sağlayan; taşınabilir, dilden ve araçtan bağımsız bir kural seti.
 
@@ -43,9 +43,11 @@ Her kuralın arkasında birkaç ilke yatar:
 agent-ruleset/
 ├── README.md       # İngilizce vitrin / entegrasyon rehberi
 ├── README-tr.md    # Türkçe vitrin / entegrasyon rehberi (bu dosya)
+├── README-de.md    # Almanca vitrin / entegrasyon rehberi
 ├── LICENSE         # MIT lisansı
+├── rules-en.md     # Kanonik kural seti — İngilizce
 ├── rules-tr.md     # Kanonik kural seti — Türkçe
-└── rules-en.md     # Kanonik kural seti — İngilizce
+└── rules-de.md     # Kanonik kural seti — Almanca
 ```
 
 **`rules-tr.md` (Türkçe) ve `rules-en.md` (İngilizce), iki kanonik ve eşdeğer kural setidir.** Anlam olarak birbirinin aynısıdır — `rules-en.md`, Türkçe kaynağın eksiksiz İngilizce çevirisidir. **Ekibinin diline uyanı seç** ve diğerini görmezden gel; projene yalnızca birini bağlarsın.
@@ -140,7 +142,7 @@ git add <your-rules-file> && git commit -m "Add AI agent guardrails"
 
 ## Katkı
 
-Kuralları iyileştiren, netleştiren veya genişleten PR'lar memnuniyetle karşılanır. **Tek koşul:** `rules-tr.md` ve `rules-en.md` senkron tutulmalıdır — birindeki her değişikliğin diğerinde de eşdeğeri yapılmalı ki iki kanonik sürüm anlamca aynı kalsın. (Aynı durum `README.md` ile `README-tr.md` için de geçerlidir.)
+Kuralları iyileştiren, netleştiren veya genişleten PR'lar memnuniyetle karşılanır. **Tek koşul:** tüm dil sürümlerini senkron tut — her `rules-*.md` anlamca diğerleriyle eşleşmeli, aynı şekilde her `README*.md`. Birindeki değişiklik diğerlerinin hepsinde de eşdeğer şekilde yapılmalı.
 
 ## Lisans
 
